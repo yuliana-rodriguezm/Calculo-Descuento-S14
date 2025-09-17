@@ -1,3 +1,5 @@
+
+// CALCULO DESCUENTO: calcula el precio final aplicando un descuento del 10% (por defecto) y un descuento del 15% (aplicado)
 public class CalculoDescuento {
 
     // Método con dos parámetros: montoTotal y calcularPorcentaje
@@ -12,7 +14,7 @@ public class CalculoDescuento {
 
     public static void main(String[] args) {
         // Ejemplo 1: usando el descuento por defecto (10%)
-        double monto1 = 456.0;
+        double monto1 = 456.0;  
         double descuento1 = calcularDescuento(monto1);
         double total1 = monto1 - descuento1;
         System.out.println("Monto: $" + monto1);
@@ -22,7 +24,7 @@ public class CalculoDescuento {
         System.out.println("");
  
         // Ejemplo 2: usando un descuento del 15%
-        double monto2 = 698.0;
+        double monto2 = 698.0; 
         double descuento2 = calcularDescuento(monto2, 15);
         double total2 = monto2 - descuento2;
         System.out.println("Monto: $" + monto2);
